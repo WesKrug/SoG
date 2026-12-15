@@ -1,0 +1,9 @@
+- Downtime is the best time! Lets build up the town
+- See [[Rebuilding Willowshore]] for beats at every location / with different NPCs
+- List of missing NPCs
+	- [[Elizeth Candora]]
+	- [[Sumika]]
+	- [[Ha Hai-er]]
+	- [[Luda Bama]]
+	- [[Kawaka Myna]]
+-

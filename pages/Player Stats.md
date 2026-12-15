@@ -1,39 +1,34 @@
 - Wyatt
-	- Perception ``
+	- Perception `5`
 	- Knowledge
-		- Arcane ``
-		- Religion ``
-		- Occult ``
-		- Nature ``
-		- Society ``
-		- Lore ``
-	- Stealth ``
+		- Lore (Labor) `4`
+	- Stealth `1`
+	-
 - Maddie
-	- Perception
+	- Perception `5`
+		- W/I 10' of shapechanged creature, free check
 	- Knowledge
-		- Arcane
-		- Religion
-		- Occult
-		- Nature
-		- Society
-		- Lore ``
-	- Stealth ``
+		- Arcana `6`
+		- Religion `5`
+		- Society `6`
+		- Lore Willowshore `7`
+	- Stealth `0`
 - Brad
-	- Perception ``
+	- Perception `8`
 	- Knowledge
-		- Arcane ``
-		- Religion ``
-		- Occult ``
-		- Nature ``
-		- Society ``
-		- Lore ``
-	- Stealth ``
+		- Nature `8`
+		- Lore `4`
+		- Religion `8`
+	- Stealth `6`
+	- Survival `8`
 - Liam
-	- Perception ``
+	- Perception `4`
 	- Knowledge
-		- Arcane ``
-		- Religion ``
-		- Occult ``
-		- Nature ``
-		- Society ``
-	- Stealth ``
+		- Religion `4`
+		- Nature `4`
+		- Occult `8`
+		- Arcana `8`
+		- Society `5`
+		- Lore (Tea) `6`
+	- Stealth `7`
+	- Thievery `7`

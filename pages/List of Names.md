@@ -5,6 +5,7 @@
 -
 - Others to use
 	- **Min Dong-sun** | Male Human
+		- Dead in the graveyard
 	- **Akihiro Mori** | Male Kitsune
 	- **Sujin Park** | Female Elf
 	- **Chit Thura** | Male Halfling

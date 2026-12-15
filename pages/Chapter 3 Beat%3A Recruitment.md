@@ -1,0 +1,5 @@
+#### Beat 3: The Whisper Campaign (Behind Closed Doors)
+
+Once the initial argument cools, have each faction send an envoy to privately court the PCs during their first night of downtime:
+- **Northridge's Offer:** **Kim Gu-Won** or **Luo Xi Yang** invites the PCs for tea at Granny Hu's estate. Hu offers them official deputy badges, a stipend from the town treasury, and first pick of salvaged gear—in exchange for enforcing her curfews and keeping an eye on "Southbank agitators."
+- **Southbank's Offer:** **Mother Otis** hosts a warm, communal dinner at the Thrice-Blessed Inn where Old Matsuki shares rare pre-invasion rice wine. He offers no coin, but promises free room and board, priority crafting from Yong Wu-Xiu and You So-Jin, and the unconditional backing of the common folk—if the PCs push back against Hu's rationing.

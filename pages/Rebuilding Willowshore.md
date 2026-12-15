@@ -1,0 +1,55 @@
+- **Granny Hu (Northridge — Order, Security, & Control):**
+	- **Her Instinct:** Treat Willowshore like a besieged garrison. She immediately orders Zheng Peng and the surviving guards to lock down the perimeter, confiscate loose weapons/supplies for "centralized rationing," and establish curfews.
+	- **Her Pitch to the PCs:** Pragmatic and unsentimental. *"Heroes are great for killing monsters, but monsters don't starve a town—panic does. We need walls, patrols, and one hand on the ledger."*
+	- **The Friction:** She quietly moves Luda Bama's smuggling network into overdrive to hoard medical supplies and luxury goods, positioning Northridge as the sole lifeline if the fog doesn't lift.
+- **Old Matsuki (Southbank — Tradition, Community, & Autonomy):**
+	- **His Instinct:** Treat Willowshore like a wounded family. He rallies farmers, carpenters, and shrines to repair roofs, tend the wounded at the Thrice-Blessed Inn, and hold proper funeral rites for the slain guards and townsfolk so their spirits don't turn restless.
+	- **His Pitch to the PCs:** Stubborn, proud, and deeply suspicious of Northridge's power grab. *"Hu Ban-niang wants to turn neighbors into prisoners. You don't heal a broken village by putting chains on the granary doors."*
+	- **The Friction:** He refuses to hand over Southbank's grain and timber reserves to Northridge quartermasters, insisting Southbank takes care of its own first.
+- ---
+- Story Beats
+	- [[Chapter 3 Beat: Recruitment]]
+	- [[Chapter 3 Beat: Dawnstep Standoff]]
+	- [[Chatper 3 Beat: Burying the dead]]
+	- Missing Boats
+	- Fixing the Ranch
+	- Moving Desna's Shrine
+	- Investigate the Old Expansion
+	- Smith Troubles
+	- Collecting Peachwood
+	- The Teahouse Owner's will
+	- Tea farm infestation
+	-
+-
+- **Northridge**
+	- ** [[Ceiba-Duyue Exchange]] :** [[Granny Hu]], [[Lelong Hu]], [[Kim Gu-Won]]
+	- ** [[Willowshore Barracks]] :** [[Zheng Peng]], [[Ha Hai-er]], [[Ho Jeong-Hui]]
+	- ** [[The Hand of Spring]]:** [[Dr. Damihansig Mababangloob]]
+	- ** [[Luo and Laws]] :** [[Luo Xi Yang]]
+	- ** [[The Happy Kappa]] :** [[De-Ge Hua]]
+	- ** [[Seven Colored Songbird]] :** [[Kazuma Oono]]
+	- ** [[Mushroom House]] :** [[Luda Bama]]
+	- ** [[The Leshy's Salon]] :** [[Mountain Summit Grass]]
+-
+- **Southbank**
+	- ** [[Matsuki Estate]] :** [[Old Matsuki]]
+	- ** [[Treesparrow's Rest]] :** [[Nadoya Sanmi]], [[Yuli Sanmi]]
+	- ** [[Thrice-Blessed Inn]] :** [[Mother Otis]]
+	- ** [[Graveside Manners]] :** [[You So-Jin]]
+	- ** [[Eternal Blaze Ironworks]] :** [[Yong Wu-Xiu]]
+	- ** [[Nine Ear Shrine]] :** [[Ba-Ming Ouh]]
+	- ** [[Willowshore Stables]] :** [[Kum Soon-chong]], [[Meng-sung]]
+	- ** [[Cloud Paper House]] :** [[Kawaka Myna]]
+	- ** [[Bakery]] :** [[Mama Bao]]
+	-
+- **Outskirts & Surrounding Area**
+	- ** [[Her Fluvial Lady of Souls]] :** [[Elizeth Candora]]
+		- [[Chatper 3 Beat: Burying the dead]]
+	- ** [[Fisheries]] :** [[Zataku]]
+	- ** [[Willowshore Dock]] :** [[Rajul Samudra]]
+	- ** [[Mother's Coil]] :** [[Igawa Jubei]]
+	- ** [[Sumika]] / Specterwood:** [[Sumika]], [[The Great Willow]]
+	- ** [[Dawn Step Bridge]] :**
+		-
+	-
+- **Traveling:** [[Shinzo]]

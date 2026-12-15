@@ -1,0 +1,6 @@
+- **The Setup:**
+	- While townsfolk gather near the center of town to clear rubble—and mourn the losses of their friends and family— [[Granny Hu]]'s guards attempt to inventory and confiscate crates of food and tools salvaged from damaged shops.
+- **The Clash:**
+	- [[Old Matsuki]] physically blocks the bridge with his walking stick, flanked by ** [[Nadoya Sanmi]] ** and ** [[Yong Wu-Xiu]] **. He accuses [[Granny Hu]] of looting under the guise of "martial law." Hu calmly counters that Matsuki's charity will leave everyone starving by autumn.
+- **The PC Hook:**
+	- Both leaders turn to the PCs—the town's newly minted saviors—demanding they endorse who holds authority over town resources while [[Governor Heh Shan-Bao]] is missing.

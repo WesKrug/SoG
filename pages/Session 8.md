@@ -1,0 +1,13 @@
+- Session 7 Recap https://playepicly.com/app/sessions/f00d92b9-1239-4157-bf61-c8e91966dac8
+	- Ended with the Grey butcher stuff
+	- Rested behind the [[B10 - Sanmi Household]] until the [[B11 - Mudwall house]] caught fire and they rushed in to find the two secret lover teenagers huddling in a corner as drunk Jinkin were causing a ruckus
+	- Help put out the fire and saved the Sanmi family
+	- Took the cucumbers to the Kappa and they left to go back to [[Gourd Lake]]
+	- Brought the Sanmi household back to Matsuki and formally leveled up
+	-
+- Last act of Chapter 2! [[Cerulean Teahouse]]
+	-
+	-
+- [[Chapter 3: The Willowshore Curse]]
+	-
+	-

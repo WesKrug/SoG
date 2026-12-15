@@ -106,7 +106,6 @@
 		-
 	-
 - **Prominent NPCs**
-  collapsed:: true
 	- [[Yong Wu-Xiu]]
 	- [[Kum Soon-chong]]
 		- [[Kum Meng-sung]]
