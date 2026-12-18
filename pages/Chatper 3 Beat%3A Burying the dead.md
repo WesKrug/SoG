@@ -1,3 +1,0 @@
-- **The Dilemma:** With dead guards and townsfolk needing burial, **Elizeth Candora** (Pharasmin cleric) and **Ba-Ming Ouh** (priestess of Daikitsu) warn that bodies left unburied in the lake risk rising as undead or drawing worse spirits.
-- **The Clash:** Matsuki demands an immediate, full-day town-wide funeral rite and timber for coffins. Granny Hu insists every able-bodied carpenter spend the next 48 hours boarding up Northridge gates and building watchtowers, arguing the dead can wait in the cold cellar.
-- **The PC Hook:** How the party allocates labor—or whether they step in to help dig graves, bless the dead, or build barricades—shifts Reputation directly and shapes how eerie the town feels at night.

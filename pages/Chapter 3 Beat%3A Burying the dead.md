@@ -1,0 +1,23 @@
+- **The Dilemma:** With dead guards and townsfolk needing burial, **Elizeth Candora** (Pharasmin cleric) and **Ba-Ming Ouh** (priestess of Daikitsu) warn that bodies left unburied in the lake risk rising as undead or drawing worse spirits.
+- **The PC Hook:** How the party allocates labor—or whether they step in to help dig graves, bless the dead, etc —shifts Reputation directly and shapes how eerie the town feels at night.
+- **Location:** [[Her Fluvial Lady of Souls]]
+- **Song:** {{video https://www.youtube.com/watch?v=kIQS15N5qYQ}}
+- **Scene:**
+	- The air is thick with incense as the townsfolk fill the area, holding incense sticks and lanterns
+	- This particularly cool, misty summer evening sets a dour atmosphere, though the warmth of the lantern distinguishes this mist with the horrible choking mist from the invasion
+	- Amidst the circle, you see two people, both very different and yet unified
+		- [[Elizeth Candora]], who a female human is very pale and hollow-eyed. She holds her flute to her chest
+		- [[Ba-Ming Ouh]], a young 15 yo female kitsune wears an oversized ceremonial apron over her mud-spattered kneeds, cradling a shallow bowl of dry whtie rice and 3 sticks of glowing incense
+	- **First**
+		- Ba-ming hesitantly steps forward, nervous for a single heartbeat. Her hands tremble slightly before steadying herself as she sets the bowl on the earth. She drops to the earth, setting her palms flat into the mud among the fallen. When she speaks, her voice is young and thing-yet it carries cleanly across the silent graveyard
+		- > "Great Lady of the Nine Ears, keeper of the seed and the harvest -- look upon your children tonight. The frost came early and out of season. The storm surged the river and flooded its banks. Still, our bowl remains full, and the roots still grip the bank. The soil borrows our warmth as we ask you to guard the hands that must plant tomorrow. Do not let our grief sour the soil."
+		- She takes a handful of grain and heads to the outer edge of the circle, gently scattering it as townsolk bow their heads, quietly whispering the names of the fallen and their lost loved ones.
+		- For a moment, a warm rush of energy feels as though it leaks from the town, and wisps of orange motes of light can be seen as though fireflies woke to light up the night sky.
+	- **Second**
+		- As Ba-ming finishes the circle, Elizeth begins to play. He tones are shaky and her arms weak, but she perseveres.
+		- Her music isn't loud. It's thin, reedy, and strangely warm. Cutting through the mist like a thread of light. It isn't a mournful dirge, but rather something akin to a lullaby or meditation. As you listen, you feel the sense as though you are walking slowly down a long path.
+		- As the melody continues, you notice the smoke from the incense stops waving calmly and for just a moment, flows straight up into the sky as lanterns around the graveyard flicker softly in unison.
+		- A faint, barely perceptible chill slides past your ankles, and Elizeth falters for just a moment. You see her brow furrow and sweat start to drop from her temple and she fights to hold onto the melody. She closes her eyes and steadies her breath and she wrestles control of the rood, and forces the final phrase home." The chill vanishes as quickly as it came, and again, the warmth from the Eternal Lantern washes over you as you now notice ghostly green motes of light begin dancing with the small orange beads far above your heads.
+	- **Third**
+		- Ba-Ming approaches the party with a paper lantern, offering it to you
+		- > She whispers "Light the first one. It should be you who, heroes. Light it and lead them on so they can find the path."

@@ -10,46 +10,49 @@
 - Story Beats
 	- [[Chapter 3 Beat: Recruitment]]
 	- [[Chapter 3 Beat: Dawnstep Standoff]]
-	- [[Chatper 3 Beat: Burying the dead]]
-	- Missing Boats
-	- Fixing the Ranch
-	- Moving Desna's Shrine
-	- Investigate the Old Expansion
-	- Smith Troubles
-	- Collecting Peachwood
-	- The Teahouse Owner's will
-	- Tea farm infestation
+	- [[Chapter 3 Beat: Burying the dead]]
+	  id:: 6b242f35-462f-4026-b52d-85f6cd16c6b2
+	- [[Chapter 3 Beat: Missing Boats]]
+	- [[Chapter 3 Beat: Fixing the Ranch]]
+	- [[Chapter 3 Beat: Moving Desna's Shrine]]
+	- [[Chapter 3 Beat: Investigate the Old Expansion]]
+	- [[Chapter 3 Beat: Smith Troubles]]
+	- [[Chapter 3 Beat: Collecting Peachwood]]
+	- [[Chapter 3 Beat:  The Teahouse Owner's will]]
+	- [[Chapter 3 Beat: Tea farm infestation]]
 	-
 -
 - **Northridge**
-	- ** [[Ceiba-Duyue Exchange]] :** [[Granny Hu]], [[Lelong Hu]], [[Kim Gu-Won]]
-	- ** [[Willowshore Barracks]] :** [[Zheng Peng]], [[Ha Hai-er]], [[Ho Jeong-Hui]]
-	- ** [[The Hand of Spring]]:** [[Dr. Damihansig Mababangloob]]
-	- ** [[Luo and Laws]] :** [[Luo Xi Yang]]
-	- ** [[The Happy Kappa]] :** [[De-Ge Hua]]
-	- ** [[Seven Colored Songbird]] :** [[Kazuma Oono]]
-	- ** [[Mushroom House]] :** [[Luda Bama]]
-	- ** [[The Leshy's Salon]] :** [[Mountain Summit Grass]]
+	- **[[Ceiba-Duyue Exchange]] :** [[Granny Hu]], [[Lelong Hu]], [[Kim Gu-Won]]
+	- **[[Willowshore Barracks]] :** [[Zheng Peng]], [[Ha Hai-er]], [[Ho Jeong-Hui]]
+	- **[[The Hand of Spring]]:** [[Dr. Damihansig Mababangloob]]
+	- **[[Luo and Laws]] :** [[Luo Xi Yang]]
+		- [[Chatper 3 Beat:  The Teahouse Owner's will]]
+	- **[[The Happy Kappa]] :** [[De-Ge Hua]]
+	- **[[Seven Colored Songbird]] :** [[Kazuma Oono]]
+	- **[[Mushroom House]] :** [[Luda Bama]]
+	- **[[The Leshy's Salon]] :** [[Mountain Summit Grass]]
 -
 - **Southbank**
-	- ** [[Matsuki Estate]] :** [[Old Matsuki]]
-	- ** [[Treesparrow's Rest]] :** [[Nadoya Sanmi]], [[Yuli Sanmi]]
-	- ** [[Thrice-Blessed Inn]] :** [[Mother Otis]]
-	- ** [[Graveside Manners]] :** [[You So-Jin]]
-	- ** [[Eternal Blaze Ironworks]] :** [[Yong Wu-Xiu]]
-	- ** [[Nine Ear Shrine]] :** [[Ba-Ming Ouh]]
-	- ** [[Willowshore Stables]] :** [[Kum Soon-chong]], [[Meng-sung]]
-	- ** [[Cloud Paper House]] :** [[Kawaka Myna]]
-	- ** [[Bakery]] :** [[Mama Bao]]
+	- **[[Matsuki Estate]] :** [[Old Matsuki]]
+	- **[[Treesparrow's Rest]] :** [[Nadoya Sanmi]], [[Yuli Sanmi]]
+	- **[[Thrice-Blessed Inn]] :** [[Mother Otis]]
+		- [[Chapter 3 Beat: Recruitment]]
+	- **[[Graveside Manners]] :** [[You So-Jin]]
+	- **[[Eternal Blaze Ironworks]] :** [[Yong Wu-Xiu]]
+	- **[[Nine Ear Shrine]] :** [[Ba-Ming Ouh]]
+	- **[[Willowshore Stables]] :** [[Kum Soon-chong]], [[Meng-sung]]
+	- **[[Cloud Paper House]] :** [[Kawaka Myna]]
+	- **[[Bakery]] :** [[Mama Bao]]
 	-
 - **Outskirts & Surrounding Area**
-	- ** [[Her Fluvial Lady of Souls]] :** [[Elizeth Candora]]
-		- [[Chatper 3 Beat: Burying the dead]]
-	- ** [[Fisheries]] :** [[Zataku]]
-	- ** [[Willowshore Dock]] :** [[Rajul Samudra]]
-	- ** [[Mother's Coil]] :** [[Igawa Jubei]]
-	- ** [[Sumika]] / Specterwood:** [[Sumika]], [[The Great Willow]]
-	- ** [[Dawn Step Bridge]] :**
+	- **[[Her Fluvial Lady of Souls]] :** [[Elizeth Candora]]
+		- [[Chapter 3 Beat: Burying the dead]]
+	- **[[Fisheries]] :** [[Zataku]]
+	- **[[Willowshore Dock]] :** [[Rajul Samudra]]
+	- **[[Mother's Coil]] :** [[Igawa Jubei]]
+	- **[[Dawn Step Bridge]] :**
+		- [[Chapter 3 Beat: Dawnstep Standoff]]
 		-
 	-
 - **Traveling:** [[Shinzo]]

@@ -1,0 +1,3 @@
+- [[session 9 recap]]
+	- https://playepicly.com/app/sessions/2b678ddd-c779-4fc5-ad1b-c1c18ccff931
+	- [[Chapter 3: The Willowshore Curse]]

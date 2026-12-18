@@ -299,7 +299,7 @@
  ;;  :charge-range    600}   ; Default value: 600
 
  ;; Favorites to list on the left sidebar
- :favorites []
+ :favorites ["Chapter 3: The Willowshore Curse" "Player Stats"]
 
  ;; Set flashcards interval.
  ;; Expected value:
@@ -421,5 +421,6 @@
  :file/name-format :triple-lowbar
  :graph/settings {:journal? true
  :builtin-pages? true}
- :graph/forcesettings {:link-dist 160
- :charge-range 1600}}
+ :graph/forcesettings {:link-dist 110
+ :charge-range 1600
+ :charge-strength -900}}
